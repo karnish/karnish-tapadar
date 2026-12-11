@@ -301,7 +301,6 @@ main {
 }
 
 .site-header :focus-visible,
-.openings :focus-visible,
 .site-footer :focus-visible {
     outline-color: #fff;
 }
@@ -391,26 +390,6 @@ main {
 
 .btn--primary:hover {
     background: var(--cobalt-deep);
-    color: #fff;
-}
-
-.btn--light {
-    background: #fff;
-    color: var(--cobalt);
-}
-
-.btn--light:hover {
-    background: var(--cobalt-wash);
-    color: var(--cobalt-deep);
-}
-
-.btn--ghost {
-    border-color: rgba(255, 255, 255, 0.6);
-    color: #fff;
-}
-
-.btn--ghost:hover {
-    background: rgba(255, 255, 255, 0.12);
     color: #fff;
 }
 
@@ -741,39 +720,78 @@ main {
     font-weight: 600;
 }
 
-/* "Prospective students" band */
+/* "Prospective students": a white card that continues the pale hero band */
 .openings {
-    padding-block: clamp(36px, 5vw, 56px);
-    background: var(--cobalt);
-    color: rgba(255, 255, 255, 0.92);
+    padding-bottom: clamp(36px, 5vw, 64px);
+    background: var(--cobalt-wash);
 }
 
-.openings__grid {
+.openings__card {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 24px 64px;
-    align-items: center;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    border: 1px solid var(--cobalt-line);
+    border-radius: var(--radius);
+    background: #fff;
+    box-shadow: 0 14px 32px -20px rgba(14, 22, 48, 0.28);
 }
 
-.openings h2 {
+.openings__intro,
+.openings__apply {
+    padding: clamp(24px, 3.5vw, 40px);
+}
+
+/* Small green "Openings" label with a status dot */
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    color: var(--green);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: currentColor;
+    box-shadow: 0 0 0 4px var(--green-wash);
+}
+
+.topic-chips {
     display: flex;
-    align-items: center;
-    gap: 12px;
-    color: #fff;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
 }
 
-.openings p {
-    max-width: 75ch;
+.topic-chips li {
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: var(--cobalt-wash);
+    color: var(--cobalt-deep);
+    font-size: 0.92rem;
+    font-weight: 500;
+    line-height: 1.4;
 }
 
-.openings strong {
-    color: #fff;
+.openings__apply {
+    display: flex;
+    flex-direction: column;
+    border-left: 1px solid var(--line);
+    color: var(--ink-soft);
 }
 
 .openings__actions {
     display: flex;
-    flex-direction: column;
-    gap: 12px;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 20px;
 }
 
 /* Research interests */
@@ -1128,14 +1146,19 @@ main {
     }
 
     .hero__grid,
-    .openings__grid,
+    .openings__card,
     .contact-layout {
         grid-template-columns: minmax(0, 1fr);
     }
 
+    /* Stacked: the sentences and buttons follow straight on from the topics. */
+    .openings__apply {
+        padding-top: 0;
+        border-left: 0;
+    }
+
     .openings__actions {
-        flex-direction: row;
-        flex-wrap: wrap;
+        padding-top: 16px;
     }
 
     /* Long remarks may wrap once the table gets narrow. */

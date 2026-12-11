@@ -17,8 +17,8 @@
 
     <!-- Site styles, and the script that adds the shared header and footer.
          After changing either file, raise ?v= on every page so browsers fetch the new copy. -->
-    <link rel="stylesheet" href="assets/css/styles.css?v=2">
-    <script src="assets/js/site.js?v=2" defer></script>
+    <link rel="stylesheet" href="assets/css/styles.css?v=3">
+    <script src="assets/js/site.js?v=3" defer></script>
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKXQD3MXWW"></script>
@@ -93,19 +93,27 @@
 
         <!-- ===== Prospective students ===== -->
         <section class="openings" id="openings" aria-labelledby="openings-title">
-            <div class="container openings__grid">
-                <div>
-                    <h2 id="openings-title"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i>Prospective students</h2>
-                    <p>
-                        I am actively looking for motivated B.Tech (OUR) and Ph.D. students interested in working in the areas of
-                        <strong>IoT Network Protocols, ML-assisted IoT networks for performance improvement, IoT Applications, and Edge Intelligence</strong>.
-                    </p>
-                    <p>If you are interested, feel free to reach out via email.</p>
-                    <p>Interested students may contact me with their CV for potential internship opportunities.</p>
-                </div>
-                <div class="openings__actions">
-                    <a class="btn btn--light" href="mailto:karnish.tapadar@snu.edu.in"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email me</a>
-                    <a class="btn btn--ghost" href="contact.html#message"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i>Send a message</a>
+            <div class="container">
+                <div class="openings__card">
+                    <div class="openings__intro">
+                        <p class="eyebrow">Openings</p>
+                        <h2 id="openings-title">Prospective students</h2>
+                        <p>I am actively looking for motivated B.Tech (OUR) and Ph.D. students interested in working in the areas of:</p>
+                        <ul class="topic-chips" aria-label="Research areas">
+                            <li>IoT Network Protocols</li>
+                            <li>ML-assisted IoT networks for performance improvement</li>
+                            <li>IoT Applications</li>
+                            <li>Edge Intelligence</li>
+                        </ul>
+                    </div>
+                    <div class="openings__apply">
+                        <p>If you are interested, feel free to reach out via email.</p>
+                        <p>Interested students may contact me with their CV for potential internship opportunities.</p>
+                        <div class="openings__actions">
+                            <a class="btn btn--primary" href="mailto:karnish.tapadar@snu.edu.in"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email me</a>
+                            <a class="btn btn--outline" href="contact.html#message"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i>Send a message</a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
