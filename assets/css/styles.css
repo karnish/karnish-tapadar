@@ -21,7 +21,8 @@
     /* Colour */
     --cobalt: #1240e0;        /* brand colour: header, links, highlights */
     --cobalt-deep: #0b2b9e;   /* hover and pressed states */
-    --cobalt-wash: #eef2ff;   /* pale background bands */
+    --page: #eef2f7;          /* page background, behind the white cards */
+    --cobalt-wash: #eef2ff;   /* pale fills: tags, badges, table headings */
     --cobalt-line: #d6defc;   /* borders on pale backgrounds */
     --ink: #0e1630;           /* headings and body text */
     --ink-soft: #48526b;      /* secondary text */
@@ -61,7 +62,7 @@ body {
     flex-direction: column;
     min-height: 100vh;
     margin: 0;
-    background: var(--paper);
+    background: var(--page);
     color: var(--ink);
     font-family: var(--font-text);
     font-size: 1rem;
@@ -175,12 +176,8 @@ main {
     padding-block: clamp(44px, 6vw, 76px);
 }
 
-.band--wash {
-    background: var(--cobalt-wash);
-}
-
-/* Two white bands in a row: one gap between them, not two. */
-.band:not(.band--wash) + .band:not(.band--wash) {
+/* All bands share the page background, so neighbours need one gap, not two. */
+.band + .band {
     padding-top: 0;
 }
 
@@ -523,6 +520,7 @@ main {
     overflow-x: auto;
     border: 1px solid var(--line);
     border-radius: var(--radius);
+    background: var(--paper);
 }
 
 .data-table {
@@ -602,7 +600,6 @@ main {
 
 .hero {
     padding-block: clamp(36px, 5vw, 64px);
-    background: var(--cobalt-wash);
 }
 
 .hero__grid {
@@ -725,10 +722,14 @@ main {
     font-weight: 600;
 }
 
-/* "Prospective students": a white card that continues the pale hero band */
+/* "Prospective students": a white card below the profile and news.
+   Its bottom padding is the usual gap between sections, so the next band starts flush. */
 .openings {
-    padding-bottom: clamp(36px, 5vw, 64px);
-    background: var(--cobalt-wash);
+    padding-bottom: clamp(44px, 6vw, 76px);
+}
+
+.openings + .band {
+    padding-top: 0;
 }
 
 .openings__card {
@@ -832,8 +833,9 @@ main {
     place-items: center;
     width: 44px;
     height: 44px;
+    border: 1px solid var(--cobalt-line);
     border-radius: 12px;
-    background: var(--cobalt-wash);
+    background: var(--paper);
     color: var(--cobalt);
 }
 
@@ -865,7 +867,6 @@ main {
 .page-header {
     padding-block: clamp(32px, 5vw, 56px);
     border-bottom: 1px solid var(--cobalt-line);
-    background: var(--cobalt-wash);
 }
 
 .page-header__inner {
@@ -886,7 +887,12 @@ main {
     gap: 10px;
 }
 
+/* Each list of papers is one white card, with a line between papers. */
 .pub-list {
+    padding-inline: clamp(18px, 3vw, 28px);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--paper);
     counter-reset: pub;
     list-style: none;
 }
@@ -898,6 +904,10 @@ main {
     padding-block: 20px;
     border-top: 1px solid var(--line);
     counter-increment: pub;
+}
+
+.pub:first-child {
+    border-top: 0;
 }
 
 .pub::before {
@@ -1042,17 +1052,19 @@ main {
     white-space: nowrap;
 }
 
+/* Previous teaching: one white card per institution */
 .experience {
     display: grid;
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
     gap: 16px 48px;
-    padding-block: 28px;
-    border-top: 1px solid var(--line);
+    padding: clamp(22px, 3vw, 32px);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--paper);
 }
 
-.experience:first-of-type {
-    padding-top: 0;
-    border-top: 0;
+.experience + .experience {
+    margin-top: 16px;
 }
 
 .experience h3 {
