@@ -728,7 +728,7 @@ main {
 
 .openings__card {
     display: grid;
-    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
     border: 1px solid var(--cobalt-line);
     border-radius: var(--radius);
     background: #fff;
@@ -769,12 +769,13 @@ main {
     list-style: none;
 }
 
+/* A 16px radius keeps one-line tags pill-shaped and two-line tags tidy. */
 .topic-chips li {
-    padding: 6px 14px;
-    border-radius: 999px;
+    padding: 5px 12px;
+    border-radius: 16px;
     background: var(--cobalt-wash);
     color: var(--cobalt-deep);
-    font-size: 0.92rem;
+    font-size: 0.875rem;
     font-weight: 500;
     line-height: 1.4;
 }
@@ -782,16 +783,22 @@ main {
 .openings__apply {
     display: flex;
     flex-direction: column;
+    justify-content: center;
     border-left: 1px solid var(--line);
     color: var(--ink-soft);
+}
+
+.openings__apply p:first-child {
+    color: var(--ink);
+    font-size: 1.05rem;
+    font-weight: 600;
 }
 
 .openings__actions {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    margin-top: auto;
-    padding-top: 20px;
+    padding-top: 8px;
 }
 
 /* Research interests */
@@ -1155,10 +1162,6 @@ main {
     .openings__apply {
         padding-top: 0;
         border-left: 0;
-    }
-
-    .openings__actions {
-        padding-top: 16px;
     }
 
     /* Long remarks may wrap once the table gets narrow. */
