@@ -26,3 +26,4 @@ Each page loads the shared header and footer with `fetch()`, which browsers bloc
 - **Publication:** in `publications.html`, copy a `<li class="pub">` block. The labels J1, C1, … are numbered automatically, in list order. Papers that are accepted but not yet published carry the green *Accepted* badge instead of a PDF button.
 - **Student:** in `students.html`, copy a table row (`<tr>`). Keep the `data-label` attributes: on phones, each value is shown under its label.
 - **Menu link:** edit `includes/header.html`. Every page picks up the change.
+- **Styles or script:** after editing `assets/css/styles.css` or `assets/js/site.js`, raise the version in the `<head>` of all six pages (`?v=2` becomes `?v=3`, and so on). Otherwise browsers may keep using their saved copy of the old file for a while, and the pages look broken.
