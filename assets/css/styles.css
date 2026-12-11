@@ -21,6 +21,7 @@
     /* Colour */
     --cobalt: #1240e0;        /* brand colour: header, links, highlights */
     --cobalt-deep: #0b2b9e;   /* hover and pressed states */
+    --header-bg: linear-gradient(90deg, #0e33bd 0%, var(--cobalt) 50%, #1d4df0 100%);
     --page: #eef2f7;          /* page background, behind the white cards */
     --cobalt-wash: #eef2ff;   /* pale fills: tags, badges, table headings */
     --cobalt-line: #d6defc;   /* borders on pale backgrounds */
@@ -235,11 +236,11 @@ main {
 /* Placeholder with the header's colour and height, so the page doesn't jump while the header loads. */
 .header-slot {
     min-height: var(--header-height);
-    background: var(--cobalt);
+    background: var(--header-bg);
 }
 
 .site-header {
-    background: var(--cobalt);
+    background: var(--header-bg);
     color: #fff;
 }
 
@@ -255,9 +256,31 @@ main {
 
 .brand {
     display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 12px;
+    align-items: center;
     color: #fff;
     line-height: 1.25;
     text-decoration: none;
+}
+
+/* "KT" badge before the name. It is decoration, so screen readers skip it
+   (the second content line; browsers that don't understand it keep the first). */
+.brand::before {
+    content: "KT";
+    content: "KT" / "";
+    grid-row: span 2;
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #fff;
+    color: var(--cobalt);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
 }
 
 .brand:hover {
@@ -298,8 +321,9 @@ main {
 }
 
 .site-nav a[aria-current="page"] {
-    background: #fff;
-    color: var(--cobalt);
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45);
 }
 
 .site-header :focus-visible,
@@ -1250,6 +1274,11 @@ main {
 
     .brand__role {
         display: none;
+    }
+
+    /* With the role line hidden, the badge sits beside the name alone. */
+    .brand::before {
+        grid-row: auto;
     }
 }
 
