@@ -468,28 +468,29 @@ main {
 }
 
 /* Year + description rows (education, work experience) */
+/* Education and work: an icon tile beside each entry, like the research interests,
+   with the years as a small label above the text, like the news dates. */
 .timeline {
+    display: grid;
+    gap: 18px;
     list-style: none;
 }
 
 .timeline li {
-    display: grid;
-    grid-template-columns: 8rem minmax(0, 1fr);
-    gap: 16px;
-    padding-block: 14px;
-    border-top: 1px solid var(--cobalt-line);
-}
-
-.timeline li:first-child {
-    padding-top: 0;
-    border-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 1.05rem;
+    font-weight: 500;
+    line-height: 1.5;
 }
 
 .timeline__when {
+    display: block;
+    margin-bottom: 2px;
     color: var(--cobalt);
-    font-family: var(--font-display);
+    font-size: 0.875rem;
     font-weight: 600;
-    white-space: nowrap;
 }
 
 /* Label + value rows (projects, theses) */
@@ -1223,7 +1224,6 @@ main {
         height: 136px;
     }
 
-    .timeline li,
     .facts > div {
         grid-template-columns: minmax(0, 1fr);
         gap: 2px;
