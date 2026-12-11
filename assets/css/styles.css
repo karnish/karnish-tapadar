@@ -19,9 +19,9 @@
 
 :root {
     /* Colour */
-    --cobalt: #1240e0;        /* brand colour: header, links, highlights */
+    --cobalt: #1240e0;        /* brand colour: links, buttons, highlights */
     --cobalt-deep: #0b2b9e;   /* hover and pressed states */
-    --header-bg: linear-gradient(90deg, #0e33bd 0%, var(--cobalt) 50%, #1d4df0 100%);
+    --header-bg: linear-gradient(90deg, #0c1a4d 0%, #142c86 100%);   /* navy, like the footer */
     --page: #eef2f7;          /* page background, behind the white cards */
     --cobalt-wash: #eef2ff;   /* pale fills: tags, badges, table headings */
     --cobalt-line: #d6defc;   /* borders on pale backgrounds */
@@ -41,7 +41,7 @@
     --radius-small: 8px;
     --container: 1120px;
     --gutter: clamp(16px, 4vw, 32px);
-    --header-height: 76px;
+    --header-height: 84px;
 }
 
 
