@@ -467,12 +467,10 @@ main {
     background: var(--cobalt);
 }
 
-/* Year + description rows (education, work experience) */
 /* Education and work: an icon tile beside each entry, like the research interests,
    with the years as a small label above the text, like the news dates. */
 .timeline {
     display: grid;
-    gap: 18px;
     list-style: none;
 }
 
@@ -808,15 +806,56 @@ main {
     padding-top: 8px;
 }
 
-/* Research interests */
+/* Research, education and work, awards and services: each section is one white card,
+   like "Prospective students", with a thin line between its two columns. */
+.panel {
+    --panel-pad: clamp(24px, 3.5vw, 40px);
+    gap: 0;
+    align-items: stretch;
+    border: 1px solid var(--cobalt-line);
+    border-radius: var(--radius);
+    background: var(--paper);
+    box-shadow: 0 14px 32px -20px rgba(14, 22, 48, 0.28);
+}
+
+.panel > div {
+    padding: var(--panel-pad);
+}
+
+.panel > div + div {
+    border-left: 1px solid var(--line);
+}
+
+/* A thin line between entries, like the news. */
+.interests li,
+.timeline li {
+    padding-block: 12px;
+    border-top: 1px solid var(--line);
+}
+
+.interests li:first-child,
+.timeline li:first-child {
+    padding-top: 0;
+    border-top: 0;
+}
+
+.interests li:last-child,
+.timeline li:last-child {
+    padding-bottom: 0;
+}
+
+/* Research interests: the animation sits in the card, beside the list. */
 .split--research {
     grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
     align-items: center;
 }
 
+.split--research > .figure-frame {
+    margin: var(--panel-pad) var(--panel-pad) var(--panel-pad) 0;
+}
+
 .interests {
     display: grid;
-    gap: 14px;
     list-style: none;
 }
 
@@ -836,7 +875,7 @@ main {
     height: 44px;
     border: 1px solid var(--cobalt-line);
     border-radius: 12px;
-    background: var(--paper);
+    background: var(--cobalt-wash);
     color: var(--cobalt);
 }
 
@@ -1197,6 +1236,16 @@ main {
     .semesters,
     .site-footer__grid {
         grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* Stacked columns in a panel: the line goes between them, across. */
+    .panel > div + div {
+        border-top: 1px solid var(--line);
+        border-left: 0;
+    }
+
+    .split--research > .figure-frame {
+        margin: 0 var(--panel-pad) var(--panel-pad);
     }
 
     .brand__role {
