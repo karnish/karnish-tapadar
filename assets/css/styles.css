@@ -619,8 +619,8 @@ main {
 
 .profile__photo {
     flex: none;
-    width: 176px;
-    height: 176px;
+    width: 220px;
+    height: 220px;
     border: 5px solid #fff;
     border-radius: 50%;
     object-fit: cover;
