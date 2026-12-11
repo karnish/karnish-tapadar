@@ -179,6 +179,11 @@ main {
     background: var(--cobalt-wash);
 }
 
+/* Two white bands in a row: one gap between them, not two. */
+.band:not(.band--wash) + .band:not(.band--wash) {
+    padding-top: 0;
+}
+
 .split {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
