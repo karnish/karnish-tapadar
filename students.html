@@ -1,277 +1,129 @@
-
 <!DOCTYPE html>
-<!--[if IE 8]> <html lang="en" class="ie8"> <![endif]-->  
-<!--[if IE 9]> <html lang="en" class="ie9"> <![endif]-->  
-<!--[if !IE]><!--> <html lang="en"> <!--<![endif]-->  
+<html lang="en">
 <head>
-    <title>Karnish</title>
-    <!-- Meta -->
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Welcome to Karnish' Profile">
-    <meta name="author" content="3rd Wave Media">    
-    <link rel="shortcut icon" href="favicon.ico">  
-    <link href='http://fonts.googleapis.com/css?family=Lato:300,400,300italic,400italic' rel='stylesheet' type='text/css'>
-    <link href='http://fonts.googleapis.com/css?family=Montserrat:400,700' rel='stylesheet' type='text/css'> 
-    <!-- Global CSS -->
-    <link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css">   
-    <!-- Plugins CSS -->
-    <link rel="stylesheet" href="assets/plugins/font-awesome/css/font-awesome.css">
-    <!-- github acitivity css -->
-    <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/octicons/2.0.2/octicons.min.css">
-    <link rel="stylesheet" href="http://caseyscarborough.github.io/github-activity/github-activity-0.1.0.min.css">
-    
-    <!-- Theme CSS -->  
-    <link id="theme-style" rel="stylesheet" href="assets/css/styles.css">
-    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Students | Dr. Karnish Tapadar</title>
+    <meta name="description" content="Ph.D. and OUR / B.Tech students working with Dr. Karnish Tapadar at Shiv Nadar University.">
+    <meta name="author" content="Karnish Tapadar">
+    <meta name="theme-color" content="#1240e0">
+    <link rel="icon" href="assets/myicon.png">
 
-   <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
-    <script src="jquery.js"></script> 
-		    
-            
-   
-<script> 
-    $(function(){
-    $("#include_header").load("include_header.html"); 
-    });
-     
-    $(function(){
-    $("#include_body").load("include_body.html"); 
-    });
-    
-    $(function(){
-    $("#include_footer").load("include_footer.html"); 
-    });
-    
-    $(function(){
-    $("#include_footer_scripts").load("include_footer_scripts.html"); 
-    });
-    
-    $(function(){
-                  $("#includedMyPopUP").load("popup.html"); 
-                });	
-    </script> 
+    <!-- Fonts and icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@600&amp;display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-<style>
-   
-.gradient-line {
-    height: 3px;
-    width: 100%;
-    margin-top: 10px;
-
-    background: linear-gradient(to right, #1a73e8, #00c6ff);
-}
-.research-card {
-    background: #f9fafc;
-    padding: 20px;
-    border-radius: 12px;
-    margin-bottom: 25px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-
-    border-left: 4px solid #5c6bc0;  /* soft elegant color */
-}
-  
-
-
-    .custom-table {
-    width: 100%;
-    border-collapse: collapse;
-    table-layout: fixed;   /* 🔥 IMPORTANT */
-}
-
-.custom-table td {
-    padding: 10px;
-    border-bottom: 1px solid #e0e0e0;
-    vertical-align: top;
-    word-wrap: break-word;
-    white-space: normal;
-}
-
-.custom-table th {
-    background: #6c7ae0;   /* soft elegant blue */
-    color: white;
-    padding: 12px;
-    text-align: left;
-    font-weight: 600;
-    border: none;
-}
-</style>
+    <!-- Site styles, and the script that adds the shared header and footer -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/site.js" defer></script>
 
     <!-- Google tag (gtag.js) -->
-	<script async src="https://www.googletagmanager.com/gtag/js?id=G-MKXQD3MXWW"></script>
-	<script>
-	  window.dataLayer = window.dataLayer || [];
-	  function gtag(){dataLayer.push(arguments);}
-	  gtag('js', new Date());
-	
-	  gtag('config', 'G-MKXQD3MXWW');
-	</script>
-    
-    <div id="include_header"></div>
-    <div id="include_body"></div>
-    
-
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKXQD3MXWW"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-MKXQD3MXWW');
+    </script>
 </head>
+<body>
+    <div class="header-slot" data-include="includes/header.html"></div>
 
-  
+    <main id="main">
+        <header class="page-header">
+            <div class="container page-header__inner">
+                <h1>Students</h1>
+                <a class="btn btn--outline" href="index.html#openings"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i>Openings for students</a>
+            </div>
+        </header>
 
-<div class="container sections-wrapper">
-    <div class="row">
-        <div class="primary col-md-12 col-sm-12 col-xs-12">
+        <div class="band">
+            <div class="container">
 
-            <section class="about section">
-                <div class="section-inner">
-
-                    <h2 class="heading" style="color: maroon;">Students</h2>
-
-                    <div class="content">
-
-                        <!-- ===== PhD Students ===== -->
-                        <div class="research-card">
-
-                            <h4 style="color:#1a73e8;"><b>PhD Students</b></h4>
-
-                            <div class="table-responsive">
-                                
-                                    <table class="table custom-table">
-
-    <colgroup>
-        <col style="width: 6%;">
-        <col style="width: 18%;">
-        <col style="width: 18%;">
-        <col style="width: 28%;">
-        <col style="width: 15%;">
-        <col style="width: 15%;">
-    </colgroup>
-                                    <thead>
-                                        <tr>
-                                            <th>SL No</th>
-                                            <th>Name</th>
-                                            <th>Institute</th>
-                                            <th>Research Topic</th>
-                                            <th>Duration of Work</th>
-                                            <th>Remarks</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                            <td>1</td>
-                                            <td>Biplab Pati</td>
-                                            <td>Shiv Nadar University</td>
-                                            <td>IoT in Healthcare</td>
-                                            <td>Spring 2026</td>
-                                            <td>Ongoing</td>
-
-                       
-                                        </tr>
-                                        <tr>
-                                            <td>2</td>
-                                            <td>Jitendra Prajapati</td>
-                                            <td>Shiv Nadar University</td>
-                                            <td>Fllod & Debris Flow Mapping using Deep Learning Techniques</td>
-                                            <td>Spring 2025</td>
-                                            <td>Part-time</td>
-
-                       
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
-
-                        </div>
-
-                        <!-- ===== OUR Students ===== -->
-                        <div class="research-card">
-
-                            <h4 style="color:#1a73e8;"><b>OUR / B.TECH Students</b></h4>
-
-                            <div class="table-responsive">
-                                <table class="table custom-table">
-                                    <colgroup>
-    <col style="width: 8%;">
-    <col style="width: 18%;">
-    <col style="width: 44%;">
-    <col style="width: 15%;">
-    <col style="width: 15%;">
-</colgroup>
-                                    <thead>
-                                         <tr>
-                                            <th>SL No</th>
-                                            <th>Name</th>
-                                            <th>Project Topic</th>
-                                            <th>Year</th>
-                                            <th>Remarks</th>
-                                        </tr>
-                                         
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                             <td>1</td>
-                                            <td>Kishika</td>
-                                            <td>Design and Evaluation of a Low-Cost IoT and ML-Enabled Assistive Framework for Elderly Users</td>
-                                            <td>2025-2026</td>
-                                            <td>Ongoing</td>
-                                        </tr>
-
-                                         <tr>
-                                            <td>2</td>
-                                            <td>Pustak Pathak</td>
-                                            <td>Feasibility and Performance Analysis of Kyber-Based Proxy Re-Encryption for Constrained Edge-Assisted IoT Systems</td>
-                                            <td>Monsoon 2025</td>
-                                            <td>Work got accepted in IEEE-GCON'26</td>
-                                        </tr>
-                                        <tr>
-                                            <td>2</td>
-                                            <td>Krishang Sharma</td>
-                                            <td>Critical-Zone-Aware Uncertainty Quantification for Turbofan RUL Predictio</td>
-                                            <td>Monsoon 2025</td>
-                                            <td>Work got accepted in IEEE-TENCON'26</td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
-
-                        </div>
-
+                <!-- ===== Ph.D. students ===== -->
+                <section class="section" aria-labelledby="phd-title">
+                    <h2 id="phd-title">Ph.D. students</h2>
+                    <div class="table-wrap">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">No.</th>
+                                    <th scope="col">Name</th>
+                                    <th scope="col">Institute</th>
+                                    <th scope="col">Research topic</th>
+                                    <th scope="col">Duration of work</th>
+                                    <th scope="col">Remarks</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td data-label="No.">1</td>
+                                    <td data-label="Name" class="name">Biplab Pati</td>
+                                    <td data-label="Institute">Shiv Nadar University</td>
+                                    <td data-label="Research topic">IoT in Healthcare</td>
+                                    <td data-label="Duration">Spring 2026</td>
+                                    <td data-label="Remarks"><span class="badge">Ongoing</span></td>
+                                </tr>
+                                <tr>
+                                    <td data-label="No.">2</td>
+                                    <td data-label="Name" class="name">Jitendra Prajapati</td>
+                                    <td data-label="Institute">Shiv Nadar University</td>
+                                    <td data-label="Research topic">Flood &amp; Debris Flow Mapping using Deep Learning Techniques</td>
+                                    <td data-label="Duration">Spring 2025</td>
+                                    <td data-label="Remarks"><span class="badge badge--neutral">Part-time</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
+                </section>
 
-                </div>
-            </section>
+                <!-- ===== OUR / B.Tech students ===== -->
+                <section class="section" aria-labelledby="our-title">
+                    <h2 id="our-title">OUR / B.Tech students</h2>
+                    <div class="table-wrap">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">No.</th>
+                                    <th scope="col">Name</th>
+                                    <th scope="col">Project topic</th>
+                                    <th scope="col">Year</th>
+                                    <th scope="col">Remarks</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td data-label="No.">1</td>
+                                    <td data-label="Name" class="name">Kishika</td>
+                                    <td data-label="Project topic">Design and Evaluation of a Low-Cost IoT and ML-Enabled Assistive Framework for Elderly Users</td>
+                                    <td data-label="Year">2025-2026</td>
+                                    <td data-label="Remarks"><span class="badge">Ongoing</span></td>
+                                </tr>
+                                <tr>
+                                    <td data-label="No.">2</td>
+                                    <td data-label="Name" class="name">Pustak Pathak</td>
+                                    <td data-label="Project topic">Feasibility and Performance Analysis of Kyber-Based Proxy Re-Encryption for Constrained Edge-Assisted IoT Systems</td>
+                                    <td data-label="Year">Monsoon 2025</td>
+                                    <td data-label="Remarks"><span class="badge badge--success"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Work got accepted in IEEE-GCON'26</span></td>
+                                </tr>
+                                <tr>
+                                    <td data-label="No.">3</td>
+                                    <td data-label="Name" class="name">Krishang Sharma</td>
+                                    <td data-label="Project topic">Critical-Zone-Aware Uncertainty Quantification for Turbofan RUL Prediction</td>
+                                    <td data-label="Year">Monsoon 2025</td>
+                                    <td data-label="Remarks"><span class="badge badge--success"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Work got accepted in IEEE-TENCON'26</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
 
+            </div>
         </div>
-    </div>
-</div>
+    </main>
 
-
-
-
-
- <!-- ******FOOTER****** --> 
- <div class="footer" id="include_footer"></div>
- <div id="include_footer_scripts"></div>
-
- 
-    <!-- Javascript -->          
-    <script type="text/javascript" src="assets/plugins/jquery-1.11.1.min.js"></script>
-    <script type="text/javascript" src="assets/plugins/jquery-migrate-1.2.1.min.js"></script>
-    <script type="text/javascript" src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>    
-    <script type="text/javascript" src="assets/plugins/jquery-rss/dist/jquery.rss.min.js"></script> 
-    <!-- github activity plugin -->
-    <script type="text/javascript" src="http://cdnjs.cloudflare.com/ajax/libs/mustache.js/0.7.2/mustache.min.js"></script>
-    <script type="text/javascript" src="http://caseyscarborough.github.io/github-activity/github-activity-0.1.0.min.js"></script>
-    <!-- custom js -->
-    <script type="text/javascript" src="assets/js/main.js"></script>    
-    
-    
-    <footer class="footer">
-        <div id="includedMyPopUP"></div>
-       </footer>	
+    <div data-include="includes/footer.html"></div>
 </body>
-
-
-<!DOCTYPE html>
+</html>
